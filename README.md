@@ -1,13 +1,13 @@
 <h1>ExSDR is a Python SDR Transciver  </h1>
-<p>Version 4.2</p>
-ExSDR is a receiver and transmitter for a sound-card I/Q radio: your homemade ExSDR board, a HackRF One, or no radio at all, making use of use of your sound device.
+<p>Version 4.19</p>
+<p>ExSDR is a receiver and transmitter for a sound-card I/Q radio: your homemade ExSDR board, a HackRF One, or no radio at all, making use of use of your sound device.</p>
+<p>Also tested with the HackRF One and ANAN (P2) Apache Labs ANAN-G2, G2E, 7000DLE, 8000DLE and other openHPSDR Protocol 2 radios, (Simulated).</p> 
 
-Note a test program and there are a number of bugs to work through.
-
-The Digital voice modes are untested on the air, both HxDX14 and HxDX26 have gone through simulation testing.
+<p>The Digital voice modes are untested on the air, HxDX14, HxDX26, AXC14 and AXC26, have gone through simulation testing.</p>
 
 Updated the Digital modes, SSTV and the NBTV, done basic testing of these modes.
+<p></p>
+
+<img width="958" height="515" alt="Screen shot" src="https://github.com/user-attachments/assets/60920b02-e071-4c5f-a4ed-1e658030cfd4" />
 
 Update will be posted at future date on this software.
-
-Untested Windows version 4.1, based on the last working Linux version for Ubuntu is available.  
