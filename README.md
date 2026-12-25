@@ -10,4 +10,4 @@ Updated the Digital modes, SSTV and the NBTV, done basic testing of these modes.
 
 <img width="958" height="515" alt="Screen shot" src="https://github.com/user-attachments/assets/60920b02-e071-4c5f-a4ed-1e658030cfd4" />
 
-Update will be posted at future date on this software.
+Update will be posted at a future date on this software.
