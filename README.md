@@ -1,6 +1,6 @@
 
 <h1>ExSDR is a Python SDR Transciver  </h1>
-<p>Version 4.25</p>
+<p>Version 4.27</p>
 <p>ExSDR is a receiver and transmitter for a sound-card I/Q radio: your homemade ExSDR board, a HackRF One, or no radio at all, making use of use of your sound device.</p>
 <p>Also tested with the HackRF One and ANAN (P2) Apache Labs ANAN-G2, G2E, 7000DLE, 8000DLE and other openHPSDR Protocol 2 radios, (Simulated).</p> 
 
